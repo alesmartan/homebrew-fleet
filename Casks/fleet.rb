@@ -1,8 +1,8 @@
 cask "fleet" do
-  # scripts/release.sh stable fills in version (the Stable's version and build)
-  # and sha256 for each Stable, in the tap's copy.
-  version "0.1.1,2132"
-  sha256 "b45a3e51b024d07ae7c5b7b6018e2dbeecefae7b6d4914cb66755c05f06e205f"
+  # scripts/release-app.sh fills in version (the release's version and build)
+  # and sha256 for each release, in the tap's copy.
+  version "0.1.2,2181"
+  sha256 "2801098bfa6cfb99ef8254e8f5c27c6d4cbb07e84b6aae29318bb4ed8f48f441"
 
   url "https://getfleet.cloud/download/app/Fleet-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Fleet"
