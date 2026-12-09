@@ -1,8 +1,8 @@
 cask "fleetcloud" do
   # scripts/release-app.sh fills in version (the release's version and build)
   # and sha256 for each release, in the tap's copy.
-  version "0.1.15,2897"
-  sha256 "841d1ead8fcc7fba8892e93cb11b1e103c854f6c373c19038d90a6719123da91"
+  version "0.1.16,2910"
+  sha256 "3412258e01f57999f242b7f2c5250290469df7abbfc493fd81224e4b2066b1a6"
 
   url "https://getfleet.cloud/download/app/Fleet-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Fleet"
